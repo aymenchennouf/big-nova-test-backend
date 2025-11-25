@@ -1,0 +1,1 @@
+{"version":3,"file":"rate-suggestion.dto.js","sourceRoot":"","sources":["../../../../src/modules/suggestions/dto/rate-suggestion.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,qDAA4C;AAC5C,6CAA8C;AAE9C,MAAa,iBAAiB;IAM5B,QAAQ,CAAU;CACnB;AAPD,8CAOC;AADC;IALC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,sDAAsD;QACnE,OAAO,EAAE,IAAI;KACd,CAAC;IACD,IAAA,2BAAS,GAAE;;mDACM"}
